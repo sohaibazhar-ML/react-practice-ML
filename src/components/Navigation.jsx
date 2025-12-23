@@ -13,6 +13,9 @@ function Navigation() {
         <li>
           <NavLink to="/products">Products</NavLink>
         </li>
+        <li>
+          <NavLink to="/hooks">Hooks</NavLink>
+        </li>
       </ul>
     </nav>
   );
